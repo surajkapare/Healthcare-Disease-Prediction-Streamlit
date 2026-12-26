@@ -32,4 +32,4 @@ For deployment, always use the scaler fitted on training data.
 
 Educational use only; not for diagnosis or treatment decisions.
 
-Final app :- https://healthcare-disease-prediction-app-qbqnuobebrilszgskr9pad.streamlit.app/
+## Final app :- https://healthcare-disease-prediction-app-qbqnuobebrilszgskr9pad.streamlit.app/
